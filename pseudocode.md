@@ -1,6 +1,6 @@
 # Pseudocode
 
-One complete visit to SAQR, from the loading sign to the booking. It borrows the shape of code, nothing more. The real source code is **not** here, many details are left out, and none of this can be run.
+A walk through SAQR from the loading sign to the booking, told in the style of code. This is a short version, **not** the source code. It shows **what** happens at each step and leaves out how it is made.
 
 The ideas behind it are explained in [the logic](logic.md).
 
