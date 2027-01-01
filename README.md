@@ -42,10 +42,6 @@ A lagoon in Dubai, seen first from the height of a falcon. You come down to the 
 |---|---|---|---|
 | ![The lagoon on a phone](screenshots/phone-1-over-the-lagoon.jpg) | ![Qamar on a phone](screenshots/phone-2-qamar.jpg) | ![The living room on a phone](screenshots/phone-3-the-living-room.jpg) | ![The villa at night on a phone](screenshots/phone-4-the-villa-at-night.jpg) |
 
-## Want the full template?
-
-Write to me on Instagram: [@shail\_\_raw](https://www.instagram.com/shail__raw/)
-
 ## Need a website of your own?
 
 I also build complete, professional websites for you or your business, frontend and backend. Tell me your idea on Instagram: [@shail\_\_raw](https://www.instagram.com/shail__raw/)
